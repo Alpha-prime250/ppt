@@ -1,4 +1,4 @@
-# Rashi Parekh Portfolio (React + Vite, no backend)
+# Portfolio (React + Vite, no backend)
 
 ## Run
 1. Install Node.js 18+
@@ -12,5 +12,5 @@
 `client/src/data/content.js`
 
 ## Resume / photo
-Resume: replace `client/public/Rashi_Parekh_Resume.pdf` (same name).
+Resume: replace  (same name).
 Photo: put `client/public/photo.jpg`.
