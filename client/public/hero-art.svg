@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D3B8"/><stop offset=".55" stop-color="#F3A97F"/><stop offset="1" stop-color="#FBD9A0"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#FFF0C4"/><stop offset=".35" stop-color="#FFD18A" stop-opacity=".85"/><stop offset="1" stop-color="#FFB27A" stop-opacity="0"/></radialGradient>
+<linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2B3A3"/><stop offset="1" stop-color="#7E7063"/></linearGradient>
+</defs>
+<rect width="900" height="620" fill="url(#sky)"/>
+<circle cx="640" cy="330" r="190" fill="url(#sun)"/>
+<path d="M0 360 C120 320 230 350 330 335 C450 318 560 350 680 330 C780 315 850 335 900 325 V620 H0Z" fill="#B7A78F" opacity=".75"/>
+<path d="M0 400 C110 365 210 395 320 378 C440 360 540 395 660 372 C770 352 850 380 900 368 V620 H0Z" fill="#8FAE82"/>
+<path d="M0 450 C100 420 200 448 310 432 C430 414 540 450 650 428 C760 408 840 436 900 424 V620 H0Z" fill="#5E8F58"/>
+<g fill="#4B7E4C"><circle cx="70" cy="440" r="26"/><circle cx="120" cy="446" r="30"/><circle cx="180" cy="448" r="24"/><circle cx="240" cy="452" r="30"/><circle cx="310" cy="448" r="26"/><circle cx="380" cy="454" r="32"/><circle cx="460" cy="456" r="28"/><circle cx="530" cy="452" r="30"/><circle cx="780" cy="440" r="30"/><circle cx="850" cy="436" r="28"/></g>
+<path d="M0 500 C130 470 260 498 380 486 C520 472 640 505 780 488 C840 481 880 486 900 484 V620 H0Z" fill="#3E7040"/>
+<g fill="#2F5E37"><circle cx="40" cy="500" r="30"/><circle cx="110" cy="505" r="34"/><circle cx="200" cy="506" r="30"/><circle cx="300" cy="508" r="36"/><circle cx="400" cy="506" r="30"/><circle cx="820" cy="500" r="34"/><circle cx="880" cy="498" r="30"/></g>
+<path d="M440 620 L470 520 C520 500 600 486 690 484 C760 484 830 500 900 530 V620Z" fill="url(#rock)"/>
+<path d="M520 505 C580 492 650 488 720 492 C700 506 560 512 520 505Z" fill="#D6C9B9" opacity=".8"/>
+<!-- girl seen from behind -->
+<g>
+<path d="M610 500 L616 442 H636 L640 500Z" fill="#2E3B5C"/>
+<path d="M642 500 L644 442 H662 L668 500Z" fill="#26324F"/>
+<path d="M606 446 C604 410 612 372 622 352 H660 C672 372 676 410 672 446Z" fill="#E8553D"/>
+<path d="M606 446 C603 420 607 396 612 380 L622 384 C618 404 616 426 618 446Z" fill="#D8472F"/>
+<path d="M672 446 C676 420 672 396 666 380 L656 384 C660 404 662 426 660 446Z" fill="#D8472F"/>
+<rect x="633" y="334" width="14" height="22" rx="6" fill="#E3B496"/>
+<path d="M620 332 C618 304 630 288 641 288 C653 288 664 304 661 332 C664 372 668 408 660 430 C652 436 644 430 641 420 C638 430 630 436 622 430 C614 408 618 372 620 332Z" fill="#241714"/>
+<circle cx="641" cy="316" r="18" fill="#241714"/>
+</g>
+</svg>
